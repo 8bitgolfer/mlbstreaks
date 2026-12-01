@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29 22:39 UTC",
-  "throughDate": "2026-11-29",
+  "updated": "2026-12-01 06:45 UTC",
+  "throughDate": "2026-12-01",
   "hitStreakThroughDate": "2026-09-27",
-  "hrThroughDate": "2026-11-28",
-  "pitcherDate": "2026-11-29",
-  "dailyHitsDate": "2026-11-29",
+  "hrThroughDate": "2026-11-30",
+  "pitcherDate": "2026-12-01",
+  "dailyHitsDate": "2026-12-01",
   "dailyHits": [],
   "hits": [
     {
@@ -233,6 +233,21 @@
       "lastGameDate": "2026-09-26"
     },
     {
+      "player": "Jackson Chourio",
+      "games": 5,
+      "atBats": 14,
+      "runs": 6,
+      "hits": 8,
+      "hr": 1,
+      "rbi": 5,
+      "bb": 2,
+      "k": 2,
+      "ba": ".571",
+      "oba": ".625",
+      "slug": ".786",
+      "lastGameDate": "2026-09-27"
+    },
+    {
       "player": "Nick Loftin",
       "games": 5,
       "atBats": 20,
@@ -263,36 +278,6 @@
       "lastGameDate": "2026-09-22"
     },
     {
-      "player": "Jackson Chourio",
-      "games": 5,
-      "atBats": 14,
-      "runs": 6,
-      "hits": 8,
-      "hr": 1,
-      "rbi": 5,
-      "bb": 2,
-      "k": 2,
-      "ba": ".571",
-      "oba": ".625",
-      "slug": ".786",
-      "lastGameDate": "2026-09-27"
-    },
-    {
-      "player": "Randy Arozarena",
-      "games": 5,
-      "atBats": 20,
-      "runs": 7,
-      "hits": 7,
-      "hr": 0,
-      "rbi": 3,
-      "bb": 2,
-      "k": 7,
-      "ba": ".350",
-      "oba": ".435",
-      "slug": ".600",
-      "lastGameDate": "2026-09-27"
-    },
-    {
       "player": "Carlos Jorge",
       "games": 5,
       "atBats": 21,
@@ -321,6 +306,21 @@
       "oba": ".381",
       "slug": ".526",
       "lastGameDate": "2026-09-25"
+    },
+    {
+      "player": "Randy Arozarena",
+      "games": 5,
+      "atBats": 20,
+      "runs": 7,
+      "hits": 7,
+      "hr": 0,
+      "rbi": 3,
+      "bb": 2,
+      "k": 7,
+      "ba": ".350",
+      "oba": ".435",
+      "slug": ".600",
+      "lastGameDate": "2026-09-27"
     },
     {
       "player": "Petey Halpin",
