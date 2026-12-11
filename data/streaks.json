@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10 06:14 UTC",
-  "throughDate": "2026-12-10",
+  "updated": "2026-12-11 08:01 UTC",
+  "throughDate": "2026-12-11",
   "hitStreakThroughDate": "2026-09-27",
-  "hrThroughDate": "2026-12-09",
-  "pitcherDate": "2026-12-10",
-  "dailyHitsDate": "2026-12-10",
+  "hrThroughDate": "2026-12-10",
+  "pitcherDate": "2026-12-11",
+  "dailyHitsDate": "2026-12-11",
   "dailyHits": [],
   "hits": [
     {
@@ -233,6 +233,21 @@
       "lastGameDate": "2026-09-26"
     },
     {
+      "player": "Jackson Chourio",
+      "games": 5,
+      "atBats": 14,
+      "runs": 6,
+      "hits": 8,
+      "hr": 1,
+      "rbi": 5,
+      "bb": 2,
+      "k": 2,
+      "ba": ".571",
+      "oba": ".625",
+      "slug": ".786",
+      "lastGameDate": "2026-09-27"
+    },
+    {
       "player": "Nick Loftin",
       "games": 5,
       "atBats": 20,
@@ -263,19 +278,19 @@
       "lastGameDate": "2026-09-22"
     },
     {
-      "player": "Jackson Chourio",
+      "player": "Heliot Ramos",
       "games": 5,
-      "atBats": 14,
-      "runs": 6,
-      "hits": 8,
-      "hr": 1,
-      "rbi": 5,
-      "bb": 2,
-      "k": 2,
-      "ba": ".571",
-      "oba": ".625",
-      "slug": ".786",
-      "lastGameDate": "2026-09-27"
+      "atBats": 19,
+      "runs": 3,
+      "hits": 7,
+      "hr": 0,
+      "rbi": 2,
+      "bb": 1,
+      "k": 6,
+      "ba": ".368",
+      "oba": ".381",
+      "slug": ".526",
+      "lastGameDate": "2026-09-25"
     },
     {
       "player": "Randy Arozarena",
@@ -306,21 +321,6 @@
       "oba": ".391",
       "slug": ".476",
       "lastGameDate": "2026-09-27"
-    },
-    {
-      "player": "Heliot Ramos",
-      "games": 5,
-      "atBats": 19,
-      "runs": 3,
-      "hits": 7,
-      "hr": 0,
-      "rbi": 2,
-      "bb": 1,
-      "k": 6,
-      "ba": ".368",
-      "oba": ".381",
-      "slug": ".526",
-      "lastGameDate": "2026-09-25"
     },
     {
       "player": "Petey Halpin",
