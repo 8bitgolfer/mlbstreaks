@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29 00:36 UTC",
-  "throughDate": "2026-12-28",
+  "updated": "2026-12-29 22:11 UTC",
+  "throughDate": "2026-12-29",
   "hitStreakThroughDate": "2026-09-27",
-  "hrThroughDate": "2026-12-27",
-  "pitcherDate": "2026-12-28",
-  "dailyHitsDate": "2026-12-28",
+  "hrThroughDate": "2026-12-28",
+  "pitcherDate": "2026-12-29",
+  "dailyHitsDate": "2026-12-29",
   "dailyHits": [],
   "hits": [
     {
@@ -113,21 +113,6 @@
       "lastGameDate": "2026-09-27"
     },
     {
-      "player": "Brice Turang",
-      "games": 6,
-      "atBats": 25,
-      "runs": 5,
-      "hits": 9,
-      "hr": 2,
-      "rbi": 7,
-      "bb": 1,
-      "k": 7,
-      "ba": ".360",
-      "oba": ".385",
-      "slug": ".720",
-      "lastGameDate": "2026-09-27"
-    },
-    {
       "player": "Jonny Deluca",
       "games": 6,
       "atBats": 23,
@@ -156,6 +141,21 @@
       "oba": ".591",
       "slug": ".778",
       "lastGameDate": "2026-09-26"
+    },
+    {
+      "player": "Brice Turang",
+      "games": 6,
+      "atBats": 25,
+      "runs": 5,
+      "hits": 9,
+      "hr": 2,
+      "rbi": 7,
+      "bb": 1,
+      "k": 7,
+      "ba": ".360",
+      "oba": ".385",
+      "slug": ".720",
+      "lastGameDate": "2026-09-27"
     },
     {
       "player": "Christian Walker",
@@ -233,19 +233,19 @@
       "lastGameDate": "2026-09-26"
     },
     {
-      "player": "Nick Loftin",
+      "player": "Jackson Chourio",
       "games": 5,
-      "atBats": 20,
-      "runs": 1,
+      "atBats": 14,
+      "runs": 6,
       "hits": 8,
       "hr": 1,
-      "rbi": 3,
-      "bb": 1,
-      "k": 3,
-      "ba": ".400",
-      "oba": ".429",
-      "slug": ".650",
-      "lastGameDate": "2026-09-24"
+      "rbi": 5,
+      "bb": 2,
+      "k": 2,
+      "ba": ".571",
+      "oba": ".625",
+      "slug": ".786",
+      "lastGameDate": "2026-09-27"
     },
     {
       "player": "Josue De Paula",
@@ -263,19 +263,19 @@
       "lastGameDate": "2026-09-22"
     },
     {
-      "player": "Jackson Chourio",
+      "player": "Nick Loftin",
       "games": 5,
-      "atBats": 14,
-      "runs": 6,
+      "atBats": 20,
+      "runs": 1,
       "hits": 8,
       "hr": 1,
-      "rbi": 5,
-      "bb": 2,
-      "k": 2,
-      "ba": ".571",
-      "oba": ".625",
-      "slug": ".786",
-      "lastGameDate": "2026-09-27"
+      "rbi": 3,
+      "bb": 1,
+      "k": 3,
+      "ba": ".400",
+      "oba": ".429",
+      "slug": ".650",
+      "lastGameDate": "2026-09-24"
     },
     {
       "player": "Randy Arozarena",
@@ -323,6 +323,21 @@
       "lastGameDate": "2026-09-25"
     },
     {
+      "player": "David Fry",
+      "games": 5,
+      "atBats": 19,
+      "runs": 3,
+      "hits": 6,
+      "hr": 1,
+      "rbi": 5,
+      "bb": 0,
+      "k": 3,
+      "ba": ".316",
+      "oba": ".350",
+      "slug": ".526",
+      "lastGameDate": "2026-09-27"
+    },
+    {
       "player": "Petey Halpin",
       "games": 5,
       "atBats": 16,
@@ -351,21 +366,6 @@
       "oba": ".391",
       "slug": ".300",
       "lastGameDate": "2026-09-26"
-    },
-    {
-      "player": "David Fry",
-      "games": 5,
-      "atBats": 19,
-      "runs": 3,
-      "hits": 6,
-      "hr": 1,
-      "rbi": 5,
-      "bb": 0,
-      "k": 3,
-      "ba": ".316",
-      "oba": ".350",
-      "slug": ".526",
-      "lastGameDate": "2026-09-27"
     },
     {
       "player": "Brandon Valenzuela",
